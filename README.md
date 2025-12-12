@@ -1,4 +1,4 @@
-# Authentication system Djando+VueJS
+# Authentication system Django+VueJS
 Currently in development – **not ready for production.**
 
 This project includes basic authentication features such as Home, Sign Up, Login, and Profile views.
